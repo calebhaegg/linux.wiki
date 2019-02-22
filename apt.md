@@ -5,5 +5,10 @@
 * more: Ett filter som söker genom en skärm i taget.
 * cat: Cat printar information antingen igenom stdin eller i en fil.
 * echo: Echo ger ut input text i vad den ger.
-* history:
-* mkdir:
+* history: Man får veta historia om kommandon när man skriver ner i datorn. Den kan också spela in och återupprepa kommandon.
+* mkdir: Mkdir kan skapa kataloger.
+* cp: Används till för att kopiera filerna och katalogerna.
+* mv: Mv tillåter antingen flytta från en katalog till en annan eller göra om namnet till ett bättre namn.
+* rm: Rm ta bort filer eller kataloger.
+* sudo: Sudo låter en tillåten användare köra en kommando som en annan användare.
+* find: Find kommandot låter dig hitta filerna i katalogen och underkataloger.
