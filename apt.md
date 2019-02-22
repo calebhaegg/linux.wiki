@@ -1,2 +1,1 @@
-* treasure item
-* Pirate ship
+> victory
