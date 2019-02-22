@@ -1,1 +1,2 @@
-**asteroid**
+* treasure item
+* Pirate ship
